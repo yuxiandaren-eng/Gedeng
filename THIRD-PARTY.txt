@@ -1,0 +1,19 @@
+﻿歌灯 2.2.0　｜　外部组件与素材
+歌灯面向个人免费提供，不向用户收取会员费、代理费或模型费用。发布者未从本版发行中获利。部分第三方服务可能按其使用者本人的账户计费。
+本项目的听写对齐、复听校对、同句练习流程、词形与语境教学、界面及桌面集成有 AI 辅助。本项目没有训练下列模型，也不对其或第三方材料主张专有权。
+
+下列组件及其衍生内容按各自许可使用。歌灯的非商业限制仅针对发布者依法有权许可的专有部分。原许可允许的复制、修改、再分发、商用及源码获取等权利不受减损。各项细节以本目录、Engine 内许可和上游声明为准。
+
+• 日语分词　kuromoji.js 的分词搜索部分采用 Apache-2.0。MeCab-IPADIC 按其专门许可经重排和压缩。
+• 假名及罗马音　WanaKana（MIT）。
+• 日中词典　JMdict © EDRDG，Tomoshi 中文释义与衍生数据 © Y1Z。选取、简化、规范读音并增加检索索引，独立数据适用 CC BY-SA 4.0。可在首次使用页和设置中的「关于歌灯」导出。详见 EDRDG 目录和 tomoshi-notice.md。
+• 图标　Lucide 及源于 Feather 的图标（ISC 和 MIT）。界面波形标记为本项目制作。
+• 语音识别　Whisper small、SYSTRAN/faster-whisper、Silero VAD（MIT）。除人声检测模型外，主要识别权重按需选装。
+• 机器翻译　M2M-100 与 ishiki-emo 转换版（MIT），权重按需选装。
+• 本机语言模型　Qwen3-4B-GGUF（Apache-2.0），权重按需选装。llama.cpp / ggml（MIT）。
+• 推理与计算　CTranslate2（MIT）、oneDNN（Apache-2.0）、ONNX Runtime（MIT 及第三方声明）、SentencePiece（Apache-2.0）、NumPy（BSD 3-Clause 及子组件声明）。
+• 运行环境　CPython 嵌入式发行包（PSF 等）、WebView2 SDK 加载器与 Windows 自带或单独安装的 Microsoft 运行环境分别适用其许可。微软运行组件、在线服务不统一宣称为开源或免费。
+• 示例　《数灯》、练习短句与伴奏为项目制作。背景插画由 AI 生成，合成语音使用 HTS Voice “Mei”，© 2009–2013 Nagoya Institute of Technology, Department of Computer Science，模型按 CC BY 3.0 发布。完整说明见本目录「来源与使用说明」。
+• 浏览器登录、第三方网站和 API 由使用者自行选择，均未为本项目背书。歌灯不收集、转售或分享第三方登录账号及套餐额度。
+
+更多许可文本及变更记录请查阅本目录及 Engine 内的 LICENSE、ThirdPartyNotices、dist-info 和相应项目文件。
