@@ -1,0 +1,8 @@
+{
+  "name": "gedeng-reader-tools",
+  "private": true,
+  "dependencies": {
+    "kuromoji": "0.1.2",
+    "wanakana": "5.3.1"
+  }
+}

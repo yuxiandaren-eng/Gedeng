@@ -1,0 +1,20 @@
+歌灯 GeDeng • 2.2.1-dev • 非官方构建
+原项目 © 2026 yuxiandaren-eng　https://github.com/yuxiandaren-eng/Gedeng
+
+这是根据公开协作版源码编译的社区版本。免费提供，禁止商用。发行者与改动说明请见发布页。
+请先核实发行者和下载来源。遇到异常请暂停，不要关闭系统安全防护。
+
+完整解压到 Windows 10/11 x64 的可写文件夹，保留 Engine 和许可等同级目录，运行 Gedeng.exe。
+需要 Microsoft Edge WebView2 Runtime 和 Visual C++ x64 运行库。可从微软网站安装。
+https://developer.microsoft.com/microsoft-edge/webview2/
+https://learn.microsoft.com/zh-cn/cpp/windows/latest-supported-vc-redist/
+
+点内置《数灯》的一句，按 G 跟练、E 接唱、L 循环、R 重听，空格播放或暂停。
+使用「导入歌曲」选择本地音频和带时间的双语 LRC，试听后可整体校准。无时间词本支持估时。
+只有日语音频时可自选安装听写模型。听写和对时在本机进行，机器结果需要复核。
+网页翻译由你在浏览器手动发送和回填。联网 API 默认关闭，由你单独确认，外部服务可能收费。
+请勿将密钥、私人录音和他人作品贴进问题区。只处理有权使用和发送的文字与音频。
+本构建默认使用独立的协作版曲库，不自动读取正式版的个人数据。删除、移动或更新前请备份。
+
+使用和再发布请阅读《使用许可.txt》《数据与联网说明.txt》及「许可」目录。
+允许按许可署名、注明改动并免费发布非官方改版。第三方组件和词典继续适用各自许可。

@@ -1,12 +1,12 @@
-# 展示材料的使用范围
+# 歌灯源码、署名与展示材料
 
-[返回歌灯项目介绍](README.md)
+[项目主页](README.md)　·　[协作许可](LICENSE.md)　·　[依赖声明](THIRD-PARTY.txt)
 
-本仓库用于展示歌灯 Windows 桌面项目。允许个人免费阅读、在本机浏览演示和运行误差核算，允许招聘人员及面试官为评估项目而查看、复核并分享本仓库链接。请优先分享链接，便于读者获取最新版本。
+原项目 © 2026 yuxiandaren-eng · https://github.com/yuxiandaren-eng/Gedeng
 
-就发布者有权许可的展示文字、界面表达、页面和复算脚本，除上述用途、适用法律、第三方许可及平台条款另有规定外，保留其他权利。未经另行书面授权，不授予将上述受保护内容用于转售、广告、收费课程或打包进商业产品的权利。公开仓库依 [GitHub 服务条款 D 节](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#d-user-generated-content) 提供站内查看、Fork 等功能。
+主分支项目自有材料按《歌灯非商业协作许可》1.0 提供，包括文档、复算脚本和作者有权许可的界面表达。可继续开发、展示并免费发布注明来源的非官方改版。使用第三方内容时须遵守各自许可。旧版 2.2.0 程序包仍适用[个人免费使用许可](PERSONAL-USE.txt)。GitHub 站内查看和 Fork 适用[平台条款](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#d-user-generated-content)。
 
-桌面程序适用[个人免费使用许可](PERSONAL-USE.txt)。主工程未公开。项目不限制他人独立实现类似功能，也不对测量事实、通用方法或第三方开放材料主张独占权。
+本项目不限制他人独立实现类似功能，也不对通用方法、测量事实及第三方开放材料主张独占权。
 
 ## 截图与试验素材
 

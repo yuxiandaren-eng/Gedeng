@@ -1,0 +1,64 @@
+/* Keep primary meaning in view while singing. Technical detail opens on demand. */
+#learn .wordTitle{gap:7px;letter-spacing:.5px;align-items:center}
+.wordTitle>span{flex:1}
+.wordTitle button{min-height:26px;color:#cec6cd;font-weight:400;font-size:12px;line-height:1.2;letter-spacing:0}
+.wordTitle .filterWords{border:1px solid var(--line);border-radius:14px;padding:4px 9px}
+.wordTitle .filterWords[aria-pressed="true"]{color:var(--accent);background:#ffa77510}
+.wordTitle .studyHelp{width:26px;height:26px;padding:4px}
+.wordTitle .studyHelp svg{width:16px;height:16px}
+#learn .usageCard{display:block;width:100%;text-align:left;margin:1px 0 13px;background:linear-gradient(115deg,#543d472e,#ffaa800c);border:1px solid #f2ad8740;padding:13px 15px;border-radius:14px;overflow-wrap:anywhere;white-space:normal;line-height:1.65}
+#learn .usageCard:hover{background-color:#ffe6be0b}
+.usageTitle{display:flex;gap:8px;line-height:1.4;align-items:center;flex-wrap:wrap;text-align:left}
+.usageTitle b{font-size:14px;color:#ffcca6;font-weight:600}
+.usageTitle span{font-size:13px;color:#fbe9e1;font-weight:500;flex:1;min-width:95px;font-family:var(--jp)}
+.usageTitle svg{width:15px;height:15px;opacity:.68;flex:none}
+.usageWhy{display:block;margin-top:6px;font-size:13px;font-weight:400;color:#e1d6dc;text-align:left}
+.wordrow .gloss{line-height:1.53}
+.wordrow .gloss small{display:block;color:#c9b9bc;margin-top:3px;font-size:12px;line-height:1.45;font-weight:400}
+.wordrow .worddetail{column-gap:12px;grid-template-columns:minmax(0,1.16fr) minmax(0,1fr)}
+.wordrow .worddetail .term strong{overflow-wrap:anywhere;max-width:100%;white-space:normal}
+.wordrow .worddetail .term small{line-height:1.5;white-space:normal}
+.wordrow.hot .gloss small{color:var(--accent)}
+.wordStudy{background:#63506c26;border:1px solid #daa5882b;border-radius:13px;margin:11px 0 4px;padding:12px 14px;color:#e5dde5;line-height:1.7;font-size:13px;overflow-wrap:anywhere}
+.wordStudy p{margin:7px 0 0;font-size:13px}
+.lemma{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 9px;line-height:1.5}
+.lemma>span,.lemma>small{font-size:12px;color:#cdc3d3}
+.lemma b{font-size:16px;font-family:var(--jp);font-weight:600;color:#fff4ee}
+.lemma .className{margin-left:auto}
+.wordPath{display:flex;gap:3px 7px;align-items:center;flex-wrap:wrap;margin:9px 0;color:#e8e5ef;font-size:14px;font-family:var(--jp);line-height:1.6}
+.wordPath span{max-width:100%}
+.wordPath i{opacity:.65;font-style:normal}
+.wordPath .now{color:var(--accent);font-weight:600}
+.shapeTags{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin:8px 0 2px}
+.shapeTags span{font-size:12px;line-height:1.45;letter-spacing:0;background:#a4e1ce10;color:#b8e4d9;border:1px solid #a4e1ce30;border-radius:6px;padding:2px 6px}
+.shapeTags .polite{color:#e2d3ff;background:#cab7fa0f;border-color:#c9a6ff36}
+.shapeTags .usage{color:#ffcca5;background:#f4bd7f0d;border-color:#ffc87e33}
+.baseGloss{font-size:12px;color:#d0c8d8;margin-top:3px}
+.piece.hot .jpbase:before{bottom:0}
+.wordParts{border-top:1px solid var(--line);margin-top:10px;padding-top:7px}
+.wordParts summary{font-size:12px;line-height:1.65;cursor:pointer;color:#ffd1ac}
+.pieceList{display:grid;gap:5px;margin:8px 0 6px;line-height:1.6}
+.pieceList>div{display:grid;grid-template-columns:minmax(48px,.55fr) minmax(65px,1fr);gap:12px}
+.pieceList b{font-family:var(--jp);font-weight:500;color:#fcf8f0}
+.pieceList span,.wordParts p{color:#ccc6d6}
+.compareForms{border-top:1px solid var(--line);padding-top:7px;margin-top:8px}
+.compareForms summary{font-size:12px;cursor:pointer;color:#ffd1ac;line-height:1.65}
+.compareForms table{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:2px 3px;margin:7px -2px 3px}
+.compareForms th{font-size:11px;color:#c4b9cf;text-align:center;font-weight:500;line-height:1.5}
+.compareForms th:first-child{width:21%;text-align:left}
+.compareForms td{line-height:1.45;padding:6px 3px;background:#dfdaf009;border-radius:6px;text-align:center;vertical-align:middle;font-size:13px;font-family:var(--jp);word-break:break-all;overflow-wrap:anywhere}
+.compareForms td span,.compareForms td small{display:block}
+.compareForms td small{font-size:11px;color:#c9bcd3;font-family:inherit;margin:0 auto 1px;letter-spacing:0}
+.compareForms td.matched,.compareForms td.matched small{background-color:#ffbe840d;color:#ffd1ac}
+.compareForms td.matched{box-shadow:inset 0 0 0 1px #ffbe8440}
+.compareForms td.matched small{background:transparent}
+.wordStudy .compareForms p{color:#c7bccf;font-size:12px;line-height:1.65}
+#body .readHelp p,#body .readHelp dl{line-height:1.85}
+#body .readHelp dt{color:var(--accent);font-size:14px;font-weight:600}
+#body .readHelp dd{margin:1px 0 11px;font-size:14px}
+@media(max-height:765px),(max-width:600px){
+ #learn .usageCard{padding:10px 12px;border-radius:11px;margin-bottom:9px}
+ .wordStudy{padding:9px 11px}
+ .usageWhy{margin-top:4px}
+ .wordrow .worddetail{column-gap:9px}
+}

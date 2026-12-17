@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#100f21">
+<title>歌灯 2.2.1-dev 非官方构建 · 日语跟唱</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<div id="art" aria-hidden="true"></div>
+<div id="shell">
+<header>
+  <div class="logo"><span class="mark"><b></b><b></b><b></b><b></b><b></b></span>歌灯</div>
+  <nav>
+    <button data-do="library"><i data-icon="Library"></i>曲库</button>
+    <button data-do="favorites"><i data-icon="Bookmark"></i>生词本</button>
+    <button id="aiMenu" data-do="ai" aria-label="AI 助教"><i data-icon="Sparkles"></i>AI 助教</button>
+    <button class="solid" data-do="import"><i data-icon="Plus"></i>导入歌曲</button>
+    <button class="icon" data-do="options" title="显示与设置"><i data-icon="Settings2"></i></button>
+  </nav>
+</header>
+<main>
+  <section id="stage">
+    <div class="songbar">
+      <button class="songtitle" data-do="library"><span id="title"></span><i data-icon="ChevronDown"></i></button>
+      <div class="songmeta"><div class="artist" id="artist"></div><button id="reviewBadge" data-do="checkLines" hidden>校对</button></div>
+    </div>
+    <div id="lyric">
+      <div class="cue"><span class="shortline"></span><span id="cue"></span><span class="shortline"></span></div>
+      <div id="jp" lang="ja"></div>
+      <div id="zh"></div>
+      <button id="nextline" data-do="next" lang="ja" title="跳到下一句"></button>
+      <div id="steps" hidden aria-live="polite"></div>
+    </div>
+    <div class="stagefoot">
+      <div class="stack sources">
+        <button class="soft" data-do="mode" id="mode"></button>
+        <div class="practiceModes" role="group" aria-label="练习方式">
+          <button data-do="normal" id="normal" title="按歌曲原进度播放">连播</button>
+          <button data-do="follow" id="follow" title="听一遍，再跟着同一句原声唱 (G)">跟练</button>
+          <button data-do="echo" id="echo" title="听一遍，再静音自己唱同一句 (E)">接唱</button>
+        </div>
+      </div>
+      <div class="stack">
+        <button class="soft" id="reading" data-do="reading" title="切换罗马音、假名或关闭注音"></button>
+        <button class="soft" id="meaning" data-do="meaning" title="显示或隐藏中文译文">译</button>
+        <button class="icon" id="focus" data-do="focus" title="沉浸模式"><i data-icon="Maximize"></i></button>
+      </div>
+    </div>
+  </section>
+  <aside>
+    <div class="tabs"><button data-do="learn" class="active"><i data-icon="BookOpen"></i>本句讲解</button><button data-do="lyrics"><i data-icon="ListMusic"></i>全部歌词</button><button class="icon" data-do="edit" title="修改本句歌词、读音与翻译"><i data-icon="Pencil"></i></button></div>
+    <section id="learn"></section>
+    <section id="lyrics" hidden></section>
+  </aside>
+</main>
+<footer>
+  <div class="timeline">
+    <time id="current">00:00</time>
+    <div class="track"><canvas id="wave"></canvas><div id="needle"></div><input id="seek" type="range" aria-label="播放进度" min="0" max="100" step="0.01" value="0"></div>
+    <time id="duration"></time>
+  </div>
+  <div class="controls">
+    <div class="stack left"><button data-do="rate" id="rate">1.0×</button><button id="sync" data-do="sync"><i data-icon="AudioLines"></i>校准</button></div>
+    <div class="transport">
+      <div class="repeatControl">
+        <button data-do="loop" id="loop" title="一直循环当前句 (L)"><i data-icon="Repeat1"></i><span>单句循环</span></button>
+        <button data-do="practice" id="practice" aria-label="练习轮数、间隔与跟练音量" title="练习轮数、间隔与跟练音量"><i data-icon="ChevronDown"></i></button>
+      </div>
+      <button class="icon" data-do="previous" title="上一句 (←)"><i data-icon="SkipBack"></i></button>
+      <button id="play" data-do="play" title="播放或暂停 (空格)"><i data-icon="Play"></i></button>
+      <button class="icon" data-do="next" title="下一句 (→)"><i data-icon="SkipForward"></i></button>
+      <button class="replay" data-do="replay" title="从这句开头重听 (R)"><i data-icon="RotateCcw"></i><span>重听本句</span></button>
+    </div>
+    <div class="stack right"><button class="icon" data-do="mute" title="静音" id="mute"><i data-icon="Volume2"></i></button><input type="range" min="0" max="1" step="0.01" id="volume" aria-label="音量" value="0.8"><button class="icon" data-do="more" title="课程操作"><i data-icon="Ellipsis"></i></button></div>
+  </div>
+</footer>
+</div>
+<dialog id="modal"><div class="dialoghead"><h2 id="dialogTitle"></h2><button data-do="close" class="icon" title="关闭"><i data-icon="X"></i></button></div><section id="body"></section></dialog>
+<div id="toast" role="status" hidden></div>
+<input id="replace" type="file" accept="audio/*,.flac,.opus,.m4a,.ogg,.wav,.mp3,.mp4,.webm" hidden>
+<script>/*PACK*/</script>
+<script>/*READER*/</script>
+<script>/*MODULES*/</script>
+<script>/*APP*/</script>
+</body>
+</html>

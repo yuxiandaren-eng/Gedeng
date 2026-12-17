@@ -1,0 +1,15 @@
+日语分句朗读
+
+original.mp3 包含 8 句原创练习文本，使用日语语音引擎在本机逐句合成。未使用歌曲录音，也未模仿歌手的声音。
+
+语音模型  HTS Voice “Mei” (mei_normal.htsvoice)
+Released by MMDAgent Project Team
+Copyright (c) 2009–2013 Nagoya Institute of Technology, Department of Computer Science
+Creative Commons Attribution 3.0 Unported (CC BY 3.0)
+https://creativecommons.org/licenses/by/3.0/
+http://www.mmdagent.jp/
+
+采用 pyopenjtalk-plus 0.4.1.post10 和 Open JTalk 在本机合成日语朗读。按跟读需要调整读音、速度、音量和句间停顿，用 LAME 编码为单声道 MP3。应用仅播放合成结果，无需安装合成引擎。
+https://github.com/tsukumijima/pyopenjtalk-plus
+https://open-jtalk.sourceforge.net/
+https://lame.sourceforge.io/

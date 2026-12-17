@@ -4,9 +4,31 @@
 
 ### [下载 Windows x64 个人免费版 ↓](https://github.com/yuxiandaren-eng/Gedeng/releases/latest/download/Gedeng-Windows-x64.zip)
 
-[版本与更新](https://github.com/yuxiandaren-eng/Gedeng/releases/latest)　·　[下载校验文件](https://github.com/yuxiandaren-eng/Gedeng/releases/latest/download/SHA256SUMS.txt)　·　[使用许可](PERSONAL-USE.txt)　·　[反馈问题](https://github.com/yuxiandaren-eng/Gedeng/issues)
+[版本与更新](https://github.com/yuxiandaren-eng/Gedeng/releases/latest)　·　[下载校验文件](https://github.com/yuxiandaren-eng/Gedeng/releases/latest/download/SHA256SUMS.txt)　·　[2.2.0 使用许可](PERSONAL-USE.txt)　·　[反馈问题](https://github.com/yuxiandaren-eng/Gedeng/issues)
 
-Windows 10 / 11 64 位。完整解压 `Gedeng-Windows-x64.zip` 到本机可写文件夹，打开 `Gedeng.exe`。请保留同级的 `Engine` 等目录。绿色 **Code** 按钮和 **Source code** 只提供本页的展示资料。
+Windows 10 / 11 64 位。完整解压 `Gedeng-Windows-x64.zip` 到本机可写文件夹，打开 `Gedeng.exe`。请保留同级的 `Engine` 等目录。源码开发请选择下方 main 分支。旧 v2.2.0 标签的 Source code 只含当时的展示资料。
+
+## 自己编译或接着开发
+
+[下载 main 源码 ZIP](https://github.com/yuxiandaren-eng/Gedeng/archive/refs/heads/main.zip)　·　[从零构建](BUILD.md)　·　[协作许可](LICENSE.md)　·　[贡献与改版](CONTRIBUTING.md)
+
+**main 为 2.2.1-dev 非商业源码协作版。** 允许修改、提交补丁、独立维护和免费发布改版。分发时保留原项目署名和许可，注明非官方身份、改版发布者与变更。禁止商用。第三方组件按各自许可使用。
+
+在 Windows x64 安装 Python 3.11+、Node.js 22+、Visual Studio 2022 C++ 桌面开发工具和 Windows SDK。解压源码，在含 `build.cmd` 的目录打开 PowerShell。
+
+```powershell
+.\build.cmd
+```
+
+首次构建下载并校验两个公开依赖，约 55 MB。完成后将 `dist/` 中新生成的 ZIP 整包解压，打开 `Gedeng.exe`。缓存齐全后可用 `.\build.cmd --offline`。无需登录、API Key、私人歌曲或大模型权重。
+
+| 想改什么 | 从哪里读起 |
+| --- | --- |
+| 双语 LRC、无时间词本和重复副歌 | [歌词解析](web/parse.js) · [时间估算](web/align.js) · [文本对时](engine/align_text.py) |
+| 跟练、接唱、重复和歌声控制 | [练习状态](web/drill.js) · [播放器](web/player.js) |
+| 读音、活用和词典 | [分词与罗马音](reader/README.md) · [活用分析](web/inflection.js) |
+| 本机听写和可选联网翻译 | [工作进程](engine/worker.py) · [语音](engine/listen.py) · [服务接口](engine/cloud.py) |
+| Windows 窗口、保存位置和打包 | [桌面程序](desktop/app.cpp) · [存储](engine/storage.py) · [构建](scripts/build.py) |
 
 ![《数灯》实机画面。罗马音在日文上方，开着单句循环，用六成原声音量练习第二句。](practice.png)
 
@@ -49,9 +71,11 @@ Get-FileHash -LiteralPath ".\Gedeng-Windows-x64.zip" -Algorithm SHA256
 
 ## 项目与使用范围
 
-这是歌灯的下载和作品展示仓库。歌灯自行设计了跟练流程、词形讲解、听写校对、逐句对时与桌面界面，开发与插画有 AI 辅助。应用以编译版提供，主工程未公开。
+歌灯的跟练流程、词形讲解、听写校对、逐句对时和桌面界面由本项目设计，开发与插画有 AI 辅助。
 
-歌灯面向个人非商业学习免费提供，发布者未从本版发行中获利。**禁止商用的约定仅覆盖发布者有权许可的专有部分**。请分享本页链接，未经许可请勿转售、换壳或另行发包。用户导入的歌曲、歌词和翻译保留原有权属。
+- 主分支源码及其构建适用[歌灯非商业协作许可](LICENSE.md)，公开源码并保留非商业限制。
+- [原版 2.2.0 下载包](https://github.com/yuxiandaren-eng/Gedeng/releases/tag/v2.2.0)继续适用其[随附许可](PERSONAL-USE.txt)。请勿将旧包换名后另发。
+- 个人曲库、导入的音频、歌词、翻译以及第三方组件的权利不因软件发布而改变。社区构建有独立的[数据与联网说明](docs/DATA.md)。
 
 分词、读音和识别使用 kuromoji.js、MeCab-IPADIC、WanaKana、Whisper、Silero VAD 等。JMdict © EDRDG 与 Tomoshi © Y1Z 的衍生日中词典可独立导出，按 CC BY-SA 4.0 使用。所有外部组件保留各自许可与权利，完整声明随下载包提供。
 
